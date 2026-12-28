@@ -6,63 +6,63 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.2/reviewdog_0.21.2_Darwin_arm64.tar.gz",
-      "checksum": "54497B0F3378936CAA22A3A11D796ACEFE4D5F35D86F5CC84C622F941C3C0C68",
+      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.3/reviewdog_0.21.3_Darwin_arm64.tar.gz",
+      "checksum": "C2A393E438E1D6DFE64E4A5EE103F1F1E839FFF605F26686D6A7083770CD0AFD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.2/reviewdog_0.21.2_Darwin_x86_64.tar.gz",
-      "checksum": "3002AD37EE7D344DE25E3C630A293AA322FC10D7B9C3FC6D4E836B616D084AE5",
+      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.3/reviewdog_0.21.3_Darwin_x86_64.tar.gz",
+      "checksum": "CA114007F4562062B4B54B422D8D2D21317B548EC64B7848E7E2AEA52E490ABD",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.2/reviewdog_0.21.2_Linux_arm64.tar.gz",
-      "checksum": "56854C078853EA53C73E1E4D627E6A90D6B68185C46EDD46AAD8BEB94564B948",
+      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.3/reviewdog_0.21.3_Linux_arm64.tar.gz",
+      "checksum": "BF84E546444CBB0325F1F2C6151549C79673117573B737884BA8ECBE9D04DC85",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.2/reviewdog_0.21.2_Linux_x86_64.tar.gz",
-      "checksum": "30413AA3C7443E9C3C157FE5766CAD40E3BB39A32E210EE69B710A8D5C4B8E51",
+      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.3/reviewdog_0.21.3_Linux_x86_64.tar.gz",
+      "checksum": "7029C2FAF54E1237454CAE8F1ADF876C965B3D13D054F1A392206459091AF4A1",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.2/reviewdog_0.21.2_Windows_arm64.tar.gz",
-      "checksum": "A7161951E19E329620CABF568E50D2431E3BF0531E8E7A2F22C6B77EE4547925",
+      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.3/reviewdog_0.21.3_Windows_arm64.tar.gz",
+      "checksum": "837F7FD4401283901D660C127C4BF802E16D7F68304C88490828DEFAF9BB2390",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.2/reviewdog_0.21.2_Windows_x86_64.tar.gz",
-      "checksum": "397959E250BFC6BC801FBA34B7D4922F2EAA4763DEACF7D32EF11BFFB284A315",
+      "id": "github_release/github.com/reviewdog/reviewdog/v0.21.3/reviewdog_0.21.3_Windows_x86_64.tar.gz",
+      "checksum": "055EF6DB0CBE744A118FC67E6F5927CBE1F2E7B4D60AB2A68934D8492FF1569A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.3/cmdx_darwin_amd64.tar.gz",
-      "checksum": "F5F05FF5DFA6702EDDE54A9A8B9B42E73E7845DA74CF749305F4884C3253F001",
+      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.4/cmdx_darwin_amd64.tar.gz",
+      "checksum": "7922A16F6C1ACFF75440EA544FDBE1CF922F1E5523EDD26338BD03BCF4CE0CFB",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.3/cmdx_darwin_arm64.tar.gz",
-      "checksum": "CF3AF89361679CE703D85F58631D91A5D7B5C2C295A6D655AAD05B103BA711CD",
+      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.4/cmdx_darwin_arm64.tar.gz",
+      "checksum": "A57BA7289BEDF8DAB29DF6216DEA1BF7D988AC38CD3B3B0F4F22340FC9CB53F3",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.3/cmdx_linux_amd64.tar.gz",
-      "checksum": "46CC5A6BDCE4F29A67DDD2E6E3D86FEB48C04B8AE7203000ADDAB23A00B33791",
+      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.4/cmdx_linux_amd64.tar.gz",
+      "checksum": "24FFA2DEDABF890C6ED288DFB1B5F8E61FCD398F5247AF01CA4F36B7BD2D9CC2",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.3/cmdx_linux_arm64.tar.gz",
-      "checksum": "0D493091427FE0F31E597715DB3CE85FACE12DA773F2367983A48A4A35D7023F",
+      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.4/cmdx_linux_arm64.tar.gz",
+      "checksum": "EABB0E880BCA5C14F312C84D55E1A03FE4E61F27903BC2E5431F083133C77EF4",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.3/cmdx_windows_amd64.zip",
-      "checksum": "F9DB129896D519DC4D2A5E543161CEED2AFD5A96524CF2A3C9B98A3D6F6C3EDC",
+      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.4/cmdx_windows_amd64.zip",
+      "checksum": "D8DFF1F6C34FC6D18CD91D1AABE70B4C68386A7A4D03CAA23DEC9191B102B9E6",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.3/cmdx_windows_arm64.zip",
-      "checksum": "A03861C4EA9B5A24B362E765AE5F11D53BB63A712CE9A1E12E3189990B1D708D",
+      "id": "github_release/github.com/suzuki-shunsuke/cmdx/v2.0.4/cmdx_windows_arm64.zip",
+      "checksum": "0737DB088E74E6D7585070F5E107A50CEBC66BFB990351509673057DDF1D736E",
       "algorithm": "sha256"
     },
     {
@@ -96,43 +96,43 @@
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v24.22.2/node-v24.22.2-darwin-arm64.tar.gz",
-      "checksum": "AA9549349E47DFFAA42DCF95D6E06ADE8C4BDAFC980979883B88767670DF385A",
+      "id": "http/nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz",
+      "checksum": "A729E07B7A04780EAF657544AB0A6D6C25A64A06F835CBC4CAF50D9FE4126E14",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v24.22.2/node-v24.22.2-darwin-x64.tar.gz",
-      "checksum": "D5E336D588C45BE0C37DBD52CC29895593009CA4997A77A1FD02815131ED0E52",
+      "id": "http/nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-x64.tar.gz",
+      "checksum": "584E8EA7A28AE61BD74D550C23883026B6FEBF7C0DEF35588A0FF62128875272",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v24.22.2/node-v24.22.2-linux-arm64.tar.gz",
-      "checksum": "95C264150ACEB7F3437A29FD6984924F5F8D1511EA3CBD6C508B83F6C555DAE2",
+      "id": "http/nodejs.org/dist/v24.24.0/node-v24.24.0-linux-arm64.tar.gz",
+      "checksum": "B6F6681E3560E4D61FFBCD6686E25640624276F4B6B28015647BBEEE0FB9A5A8",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v24.22.2/node-v24.22.2-linux-x64.tar.gz",
-      "checksum": "361718C444E49AF2CA5A110C83BA6A8901143F23AB285EBBEF0341F391F482A9",
+      "id": "http/nodejs.org/dist/v24.24.0/node-v24.24.0-linux-x64.tar.gz",
+      "checksum": "DDE10A3A9DC4B3A942ECD0AEF322DD9ED3AD869EEBE7988CFBA8101EFD6EA937",
       "algorithm": "sha256"
     },
     {
-      "id": "http/nodejs.org/dist/v24.22.2/node-v24.22.2-win-x64.zip",
-      "checksum": "CA1BFF5D8EAD13C9F2EA404A176DB46BD430704D5B5113734049FA365E7799E2",
+      "id": "http/nodejs.org/dist/v24.24.0/node-v24.24.0-win-x64.zip",
+      "checksum": "97CDE0E6F2BFC44422CDB37EA507CA06F257B8BD70852EE532D44684E46561FC",
       "algorithm": "sha256"
     },
     {
-      "id": "http/unofficial-builds.nodejs.org/download/release/v24.22.2/node-v24.22.2-linux-arm64-musl.tar.gz",
-      "checksum": "70AFD250A927FBC32F3D95A58597EFDF14AA8AD194E894268F9B8309A2DAB84E",
+      "id": "http/unofficial-builds.nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-arm64-musl.tar.gz",
+      "checksum": "95CDAD33DD2B3747250D46FF0E043C08BE465099690A7D5CE82D077662931049",
       "algorithm": "sha256"
     },
     {
-      "id": "http/unofficial-builds.nodejs.org/download/release/v24.22.2/node-v24.22.2-linux-x64-musl.tar.gz",
-      "checksum": "867E322D67294E9C405F10CAE5D70ED2E4940BB367FA47DBCB5151C9899D7C04",
+      "id": "http/unofficial-builds.nodejs.org/download/release/v24.24.0/node-v24.24.0-linux-x64-musl.tar.gz",
+      "checksum": "88493A09F6C2E5C1D9606B96A8920C09645CEF911C90C3A09EF37C9613D3D3F0",
       "algorithm": "sha256"
     },
     {
-      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.583.0/registry.yaml",
-      "checksum": "4DF93DAEA98288B1C20AFA5AA9559CD09E6311C82D5FEBB6081B0D7F5F57A3EF",
+      "id": "registries/github_content/github.com/aquaproj/aqua-registry/v4.611.0/registry.yaml",
+      "checksum": "2E53C9F8E3B156E9EF20F8AA021CA19E7133E739F6907E919C0BE7CC3A8BDE0F",
       "algorithm": "sha256"
     }
   ]
